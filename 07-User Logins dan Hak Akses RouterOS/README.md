@@ -71,7 +71,7 @@ Sesi console ditutup dengan `/quit`, lalu login memakai user `guest`. Dan jalank
 /ip address print
 /system identity set name=test
 ```
-![](images/test-guest.png)
+![](images/guest-test.png)
 
 Penjelasan:
 
