@@ -15,7 +15,6 @@ Topologi sama dengan Lab 04 sampai Lab 07. Upgrade membutuhkan router terhubung 
 | R1 | ether1 (WAN) | Dinamis dari node NAT (DHCP) |
 | R1 | ether2 (LAN) | 192.168.10.1/24 |
 | PC1 | eth0 | 192.168.10.2/24 |
-```
 
 ## Langkah
 
